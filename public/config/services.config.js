@@ -26,7 +26,7 @@ const SERVICE_LINKS = {
     abl: {
         tag: 'abl',
         nombre: 'ABL (Municipalidad)',
-        url: 'https://lb.agip.gob.ar/ConsultaABL',
+        url: 'https://lb.agip.gob.ar/ConsultaABL/',
         icono: 'building'
     },
     expensas: {

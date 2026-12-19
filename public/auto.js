@@ -838,7 +838,7 @@ async function sumatoriaLiquidacionMensual (liquidaciones, fechaVencimiento) {
                     //console.log( `sumaDetalles contrato ${cId} propietario ${prop}`, sumaDetalles);
                     let sumaDetallesOnlyProp = l.detallesOnlyProp.reduce((acc, curr) => acc + Number(curr[1]), 0);
                     //console.log( `sumaDetallesOnlyProp contrato ${cId} propietario ${prop}`, sumaDetallesOnlyProp);
-                    let comision = Math.floor(Number(l.montoAlquiler) * -0.05);
+                    let comision = Math.round(Number(l.montoAlquiler) * -0.05);
                     let total = Number(l.montoAlquiler) + comision + sumaDetalles + sumaDetallesOnlyProp;
                     //console.log(`comision contrato ${cId} propietario ${prop}`, comision);
                     //console.log(`montoAlquiler contrato ${cId} propietario ${prop}`, l.montoAlquiler);
