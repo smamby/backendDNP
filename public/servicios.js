@@ -635,10 +635,10 @@ async function openDataService(nameService) {
         alert('No hay servicios activos en este contrato');
         return
     }
-    if (!serviciosActivos.includes(nameService)) {
-        alert('Este servicio no esta activo para este contrato');
-        return
-    }
+    // if (!serviciosActivos.includes(nameService)) {
+    //     alert('Este servicio no esta activo para este contrato');
+    //     return
+    // }
     const modalSection4 = document.getElementById('modal4-background');
     const modal4 = document.getElementById('modal4');
     const btnClose = document.getElementById('cerrar-modal4')
