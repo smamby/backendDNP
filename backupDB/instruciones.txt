@@ -1,0 +1,6 @@
+# Hace falta instalar mongosh
+
+winget install MongoDB.Shell
+
+#configurar correctamente el nombre de la base de datos en la primer linea de configuracion
+$URI = "mongodb://localhost:27017/delNorteProp"
