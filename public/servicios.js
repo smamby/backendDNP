@@ -628,17 +628,17 @@ async function openDataService(nameService) {
 
     if (contratoLevantado.length === 0) {
         alert('No hay un contrato seleccionado,  busca uno');
-        return
+        //return
     }
     let serviciosActivos = Object.keys(contratoLevantado[0]).filter(key => contratoLevantado[0][key] === true);
     if (serviciosActivos.length === 0) {
         alert('No hay servicios activos en este contrato');
-        return
+        //return
     }
-    // if (!serviciosActivos.includes(nameService)) {
-    //     alert('Este servicio no esta activo para este contrato');
-    //     return
-    // }
+    if (!serviciosActivos.includes(nameService)) {
+        alert('Este servicio no esta activo para este contrato');
+        //return
+    }
     const modalSection4 = document.getElementById('modal4-background');
     const modal4 = document.getElementById('modal4');
     const btnClose = document.getElementById('cerrar-modal4')
